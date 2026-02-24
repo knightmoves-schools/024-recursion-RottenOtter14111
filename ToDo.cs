@@ -4,7 +4,6 @@ public class ToDo
 {
     public string[] MarkAsDone(string[] todos)
     {
-        // Handle null input (optional but good practice)
         if (todos == null)
         {
             return null;
@@ -31,3 +30,4 @@ public class ToDo
         MarkAsDoneRecursive(todos, index + 1);
     }
 }
+
